@@ -1,0 +1,561 @@
+  @import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+  * {
+      padding: 0;
+      margin: 0;
+  }
+
+  body {
+      background-color: black;
+
+  }
+
+  .main {
+      height: 80vh;
+      background-image: url("images/jay3.jpg");
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-size: max(1000px, 100vw);
+      position: relative;
+
+
+
+
+  }
+
+
+
+
+
+
+
+
+
+
+  .main .box {
+      height: 80vh;
+      width: 100%;
+      opacity: 0.65;
+      background-color: black;
+      position: absolute;
+      top: 0;
+
+
+
+
+
+
+  }
+
+  nav {
+      /* background-color:   rgb(255, 0, 0); */
+      max-width: 60vw;
+      margin: auto;
+      justify-content: space-between;
+      display: flex;
+
+      align-items: center;
+      height: 62px;
+
+
+
+  }
+
+  nav img {
+      position: relative;
+      z-index: 10;
+      width: 12vw;
+      position: right;
+      right: 100px;
+
+
+  }
+
+  button {
+      position: relative;
+      z-index: 10;
+
+
+
+  }
+
+  .hero {
+      height: calc(100% - 120px);
+      color: aliceblue;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      position: relative;
+      gap: 25px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      padding: 30px;
+
+
+  }
+
+  .hero> :first-child {
+
+      font-size: 25px;
+      text-align: center;
+
+  }
+
+  .hero>:nth-child(2) {
+      font-size: 20px;
+      font-weight: 400;
+      text-align: center;
+  }
+
+  .hero> :nth-child(3) {
+      font-weight: 400;
+      font-size: 15px;
+      text-align: center;
+  }
+
+  .separation {
+      height: 3px;
+      background-color: rgb(107, 107, 107);
+      position: relative;
+
+  }
+
+  .btn {
+      padding: 4px 8px;
+      /* font-weight: bold; */
+      background-color: white;
+      border-radius: 4px;
+      background: transparent;
+      border: 2px solid rgb(164, 164, 164);
+      color: white;
+      cursor: pointer;
+
+
+  }
+
+  .btn-red-sm {
+      background-color: red;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      margin-left: 7px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+
+  }
+
+
+  .btn-red {
+      background-color: red;
+      color: white;
+      padding: 3px 24px;
+      font-size: 20px;
+      border: none;
+      font-weight: 700;
+      border-radius: 4px;
+      margin-left: 4px;
+
+
+  }
+
+  .main input {
+      padding: 3px 24px;
+      font-size: 17px;
+      border: none;
+      border-radius: 4px;
+      color: rgb(249, 249, 249);
+      background-color: rgba(23, 23, 23, 0.7);
+      border: 2px solid rgb(164, 164, 164);
+      width: 15vw;
+
+
+
+
+  }
+
+  .first {
+      color: white;
+      display: flex;
+      justify-content: center;
+      max-width: 70vw;
+      margin: auto;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+  }
+
+  .secImg img {
+      width: 29vw;
+      position: relative;
+      margin-top: 40px;
+      left: 40px;
+      bottom: 10px;
+
+
+
+
+
+
+
+
+
+
+
+  }
+
+  .secImg {
+      position: relative;
+      position: left;
+      left: 70px;
+
+
+
+
+  }
+
+  .secImg video {
+
+      width: 26.5vw;
+
+      position: absolute;
+
+      margin-bottom: 50px;
+      margin-right: 50px;
+      margin-top: 45px;
+      left: 55px;
+      right: 30px;
+      border-radius: 3px;
+
+
+
+
+
+  }
+
+
+  .first>div :nth-child(1) {
+      font-size: 35PX;
+      font-weight: bold;
+
+  }
+
+  .first>div :nth-child(2) {
+      font-size: 20PX;
+
+  }
+
+  .first div {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+  }
+
+  .first div span span {
+      color: red;
+  }
+
+  section.first div {
+      position: relative;
+      right: 90px;
+  }
+
+  .firstsecond img {
+      margin-left: 90px;
+  }
+
+
+  .second {
+      color: white;
+      display: flex;
+      justify-content: center;
+      max-width: 70vw;
+      margin: auto;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      position: relative;
+      left: 90px;
+
+
+  }
+
+  .jayImg img {
+      width: 34vw;
+      position: relative;
+      margin-top: 40px;
+      right: 90px;
+      bottom: 10px;
+
+  }
+
+  .jayImg {
+      position: relative;
+      position: right;
+      right: 100px;
+
+  }
+
+
+  .second>div :nth-child(1) {
+      font-size: 35PX;
+      font-weight: bold;
+
+
+
+  }
+
+  .second>div :nth-child(2) {
+      font-size: 20PX;
+
+  }
+
+  .second div {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+  }
+
+  .second div span span {
+      color: red;
+  }
+
+
+
+
+
+  .third {
+      color: white;
+      display: flex;
+      justify-content: center;
+      max-width: 70vw;
+      margin: auto;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+  }
+
+  .jay1Img {
+      position: relative;
+      position: left;
+      left: 70px;
+  }
+
+  .jay1Img img {
+      width: 29vw;
+      position: relative;
+      margin-top: 40px;
+      left: 40px;
+      bottom: 10px;
+
+  }
+
+
+
+
+  .third>div :nth-child(1) {
+      font-size: 35PX;
+      font-weight: bold;
+
+  }
+
+  .third>div :nth-child(2) {
+      font-size: 20PX;
+
+  }
+
+  .third div {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+  }
+
+  .third div span span {
+      color: red;
+  }
+
+
+
+
+
+  .fourth {
+      color: white;
+      display: flex;
+      justify-content: center;
+      max-width: 70vw;
+      margin: auto;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+  }
+
+  .jay2Img {
+      position: relative;
+      position: right;
+      right: 70px;
+
+  }
+
+  .jay2Img img {
+      width: 34vw;
+      position: relative;
+      margin-top: 40px;
+      right: 90px;
+      bottom: 10px;
+
+
+
+  }
+
+  .fourth>div :nth-child(1) {
+      font-size: 35PX;
+      font-weight: bold;
+
+
+
+  }
+
+  .fourth>div :nth-child(2) {
+      font-size: 20PX;
+
+  }
+
+  .fourth div {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+  }
+
+  .fourth div span span {
+      color: red;
+  }
+
+  .faq {
+      color: white;
+      background-color: black;
+
+  }
+
+  .faq h2 {
+      text-align: center;
+      padding: 35px;
+      font-size: 35px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+  }
+
+  .faqB {
+      display: flex;
+      background-color: rgb(37, 36, 36);
+      justify-content: space-between;
+      padding: 20px 10px 30px;
+      width: 60vw;
+      max-width: 100%;
+      margin: 10px auto;
+      color: white;
+      font-size: 25px;
+      height: 5px;
+      cursor: pointer;
+      transition: all 0.5s ease-out;
+
+
+  }
+
+  .faqB:hover {
+      background-color: rgb(65, 65, 65);
+  }
+
+  .faqB span {
+      font-size: 25px;
+      text-align: center;
+
+
+  }
+
+  .faq h2 span {
+      color: red;
+  }
+
+  footer {
+      color: white;
+      max-width: 60vw;
+      margin: auto;
+      padding: 14px;
+
+  }
+
+  .footer {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      color: white;
+
+
+
+
+
+  }
+
+  .items {
+      display: flex;
+      flex-direction: column;
+      gap: 23px;
+      margin-left: 50px;
+      display: flex;
+      justify-items: center;
+      align-items: center;
+
+
+
+  }
+
+  footer a {
+      text-decoration: none;
+      color: white;
+      font-size: 15px;
+      display: flex;
+
+
+
+
+
+  }
+
+  footer .question {
+      padding: 34px;
+      font-size: larger;
+  }
+
+  .hero input {
+      padding: 3px 24px;
+      font-size: 17px;
+      border: none;
+      border-radius: 4px;
+      color: rgb(249, 249, 249);
+      background-color: rgba(23, 23, 23, 0.7);
+      border: 2px solid rgb(164, 164, 164);
+      width: 15vw;
+
+  }
+
+  .code {
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      font-size: 25px;
+  }
+
+  .code span span {
+      color: red;
+  }
